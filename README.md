@@ -68,6 +68,10 @@ For quickly deploying a single HTML page for preview, use the Streaming HTTP MCP
 
 Source code: https://github.com/TencentEdgeOne/self-hosted-pages-mcp
 
+## Glama MCP Server Listing
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/TencentEdgeOne/edgeone-makers-mcp), where you can browse its tools and quality score, and test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+
 ## License
 
 MIT
