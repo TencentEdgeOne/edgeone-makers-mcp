@@ -1,5 +1,7 @@
 # EdgeOne Makers MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tencentedgeone-edgeone-makers-mcp-77c0276f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tencentedgeone-edgeone-makers-mcp-77c0276f)
+
 An MCP service for deploying full-stack projects to EdgeOne Makers and obtaining publicly accessible URLs.
 
 ## Requirements
